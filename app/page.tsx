@@ -117,7 +117,6 @@ export default function Home() {
       >
         <div>
           <h1 className="text-4xl font-bold mb-2 flex items-center gap-3">
-  <span className="text-4xl">✨</span>
   <span style={{background: "linear-gradient(90deg, #FF8EAD, #4FD1C5)", WebkitBackgroundClip: "text", WebkitTextFillColor: "transparent"}}>
     CodeSense AI
   </span>
